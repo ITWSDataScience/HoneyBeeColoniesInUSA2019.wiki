@@ -4,7 +4,7 @@ Welcome to the HoneyBeeColoniesInUSA2019 wiki!
 
 # Quick navigation
 
-|  [About the project](about-the-project.md) |  [Datasets](datasets.md)  |  [Technical Documentation](technical-doc.md)  |
+|  [About the project](About-the-project.md) |  [Datasets](datasets.md)  |  [Technical Documentation](technical-doc.md)  |
 |---|----|----|
 |  ![detail_icon](media/icons/detail.png) |  ![database_icon](media/icons/data-management.png)  | ![tech_doc_icon](media/icons/technical_doc_icon.png)   |
 | The instructions, the topic of the project, abstract and motivation, visualization  |  The datasets used in this project  |  Technical documentation of the software involved in this project  |
