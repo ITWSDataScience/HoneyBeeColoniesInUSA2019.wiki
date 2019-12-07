@@ -26,3 +26,53 @@ this project.
 
 # Analyzing Datasets and Driving Conclusions
 
+## Workflow for Data analysis
+
+![workflow_for_data_analysis](Visualization/workflow-for-data-analysis.png)
+
+## Exploratory Data Analysis
+
+Initial data patterns within the individual datasets are plotted using Tableau and Google Sheets.
+
+The graphs in Fig. 1 reflect the bee colony populations in both 1998 and 2014, which highlights the changes in populations between those years.
+
+![honey_bee_population_in_1998_and_2014](Visualization/honey_population_first_last.png)
+
+Fig. 1 The honey bee population in both 1998 and 2014.
+
+## Model Application
+
+Multiple graphing techniques programmed in R are used to inspect and aggregate the datasets.
+
+### Question 1
+
+The graph in Fig. 2 demonstrates the correlation between honey production and bee colony population for all states from 1998 to 2014. However, the second graph shows that there is no correlation when honey price data is accounted for.
+
+![Final_correlation](Visualization/Final_Correlation.png)
+
+Fig 2 The correlation between Honey bee colonies and the honey production.
+
+![bee_population_and_production_vs_honey_price](Visualization/plt.png)
+
+Fig. 3 Honey bee population and production's effect on honey price.
+
+### Question 2
+
+The graph in Fig. 4 shows that there is not a correlation between bee colony population and pesticide usage for all states from 1998 to 2014. Our model is the blue line.
+
+![correlation_between_bee_population_and_pesticide_usage](Visualization/Final_CN.png)
+
+Fig. 4 Correlation between Honey bee colonies and pesticide usage.
+
+## Honey Price in cents between 1998 ~ 2014
+
+The grah in Fig. 4 demonstrates the change in the price of
+honey from 1998 to 2014 for each state.
+
+![honey_price_in_cents_between_1998_to_2004](Visualization/ezgif.com-apng-to-gif.gif)
+
+Fig. 5 Change in honey price from 1998 to 2014.
+
+# Conclusion
+
+We found the data analysis to be inconclusive. There is a relationship between bee colony population and honey production, however, there is no direct linear relationship with the price of honey. Additionally, the number of unique types of pesticides used within a given state does not correlate with the bee colony population within that state.
