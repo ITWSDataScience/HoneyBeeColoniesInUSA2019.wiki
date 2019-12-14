@@ -42,9 +42,9 @@ Fig. 1 The honey bee population in both 1998 and 2014.
 
 Fig. 2 depicts the honey bee colonies over the years between 1998 to 2014.
 
-![honey_bee_populations_between_1998_to_2004](Visualization/ezgif.com-apng-to-gif.gif)
+There is also a video of the same gif.
 
-Fig. 2 Honey bee colonies in the US each year between 1998 to 2014.
+![bee colony visualization video](https://vimeo.com/379460628)
 
 ## Model Application
 
