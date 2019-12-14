@@ -31,7 +31,7 @@ Then, create the YAML files in which to specify which attributes are the ones to
 
 Note! The attributes must be listed with "-" otherwise the codes would not recognize it as a member of the list of attributes to be kept. Likewise, I added one YAML for each of the datasets that I will be using. 
 
-The final directory arrangement would look somewhat like this:
+The final file arrangement would look somewhat like this:
 
 ```
 datasets_to_work_on
