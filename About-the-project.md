@@ -40,38 +40,43 @@ The graphs in Fig. 1 reflect the bee colony populations in both 1998 and 2014, w
 
 Fig. 1 The honey bee population in both 1998 and 2014.
 
+Fig. 2 depicts the honey bee colonies over the years between 1998 to 2014.
+
+![honey_bee_populations_between_1998_to_2004](Visualization/ezgif.com-apng-to-gif.gif)
+
+Fig. 2 Honey bee colonies in the US each year between 1998 to 2014.
+
 ## Model Application
 
 Multiple graphing techniques programmed in R are used to inspect and aggregate the datasets.
 
 ### Question 1
 
-The graph in Fig. 2 demonstrates the correlation between honey production and bee colony population for all states from 1998 to 2014. However, the second graph shows that there is no correlation when honey price data is accounted for.
+The graph in Fig. 3 demonstrates the correlation between honey production and bee colony population for all states from 1998 to 2014. However, the second graph shows that there is no correlation when honey price data is accounted for.
 
 ![Final_correlation](Visualization/Final_Correlation.png)
 
-Fig 2 The correlation between Honey bee colonies and the honey production.
+Fig 3 The correlation between Honey bee colonies and the honey production.
 
 ![bee_population_and_production_vs_honey_price](Visualization/plt.png)
 
-Fig. 3 Honey bee population and production's effect on honey price.
+Fig. 4 Honey bee population and production's effect on honey price.
 
 ### Question 2
 
-The graph in Fig. 4 shows that there is not a correlation between bee colony population and pesticide usage for all states from 1998 to 2014. Our model is the blue line.
+The graph in Fig. 5 shows that there is not a correlation between bee colony population and pesticide usage for all states from 1998 to 2014. Our model is the blue line.
 
 ![correlation_between_bee_population_and_pesticide_usage](Visualization/Final_CN.png)
 
-Fig. 4 Correlation between Honey bee colonies and pesticide usage.
+Fig. 5 Correlation between Honey bee colonies and pesticide usage.
 
 ## Honey Price in cents between 1998 ~ 2014
 
-The grah in Fig. 4 demonstrates the change in the price of
-honey from 1998 to 2014 for each state.
+The grah in Fig. 6 demonstrates the change in the price of honey from 1998 to 2014 for each state.
 
-![honey_price_in_cents_between_1998_to_2004](Visualization/ezgif.com-apng-to-gif.gif)
+![Honey_Prices_per_state_over_1998-2014_Visualizations](Visualization/Honey_Prices_per_state_over_1998-2014_Visualizations.png)
 
-Fig. 5 Change in honey price from 1998 to 2014.
+Fig. 6 Change in honey price from 1998 to 2014.
 
 # Conclusion
 
