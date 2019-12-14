@@ -58,7 +58,7 @@ The graph in Fig. 3 demonstrates the correlation between honey production and be
 
 Fig 3 The correlation between Honey bee colonies and the honey production.
 
-![bee_population_and_production_vs_honey_price](Visualization/plt.png)
+![bee_population_and_production_vs_honey_price](Visualization/newplot.png)
 
 Fig. 4 Honey bee population and production's effect on honey price.
 
