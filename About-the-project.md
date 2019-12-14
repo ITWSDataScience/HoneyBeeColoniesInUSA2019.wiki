@@ -46,7 +46,7 @@ Fig. 2 depicts the honey bee colonies over the years between 1998 to 2014.
 
 There is also a video of the same gif.
 
-![bee colony visualization video](https://vimeo.com/379460628)
+[![bee population over the years](media/1998.png)](https://vimeo.com/379460628)
 
 ## Model Application
 
