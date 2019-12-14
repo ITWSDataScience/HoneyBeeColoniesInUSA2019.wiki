@@ -13,7 +13,7 @@ Welcome to the HoneyBeeColoniesInUSA2019 wiki!
 
 Ask the authors and maintainers of the project:
 
-- [Pragati Pant]()
-- [Meenu Ravi]()
-- [Josephine Lyons]()
-- [Charly Huang]()
+- [Pragati Pant](pantp@rpi.edu)
+- [Meenu Ravi](ravim@rpi.edu)
+- [Josephine Lyons](lyonsj7@rpi.edu)
+- [Charly Huang](huangc11@rpi.edu)
